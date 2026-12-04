@@ -22,53 +22,6 @@
       width: min(100%, 1040px);
       padding-right: 24px;
     }
-    .human {
-      width: min(100%, 340px);
-      margin: 0 auto;
-      padding: 22px;
-      border: 2px solid #5364df;
-      border-radius: 14px;
-      background: #f8faff;
-      text-align: center;
-    }
-    .human h2 { margin: 0; font-size: 22px; font-weight: 600; }
-    .human p { margin: 8px 0 0; color: #64708a; font-size: 14px; }
-    .chat-connection {
-      position: relative;
-      display: grid;
-      place-items: center;
-      height: 110px;
-      text-align: center;
-    }
-    .chat-connection::before {
-      content: "";
-      position: absolute;
-      top: 4px;
-      bottom: 4px;
-      left: calc(50% - 1px);
-      width: 2px;
-      background: #5364df;
-    }
-    .chat-arrows::before, .chat-arrows::after {
-      content: "";
-      position: absolute;
-      left: calc(50% - 5px);
-      width: 10px;
-      height: 10px;
-      border-left: 2px solid #5364df;
-      border-top: 2px solid #5364df;
-    }
-    .chat-arrows::before { top: 3px; transform: rotate(45deg); }
-    .chat-arrows::after { bottom: 3px; transform: rotate(225deg); }
-    .chat-label {
-      position: relative;
-      padding: 8px 14px;
-      background: #fff;
-      color: #5364df;
-      font-size: 15px;
-      font-weight: 600;
-    }
-    .chat-label small { display: block; margin-top: 3px; font-size: 12px; font-weight: 400; }
     .maintenance-note {
       display: block;
       margin-top: 8px;
@@ -110,7 +63,7 @@
     .insights .service-heading, .cosmos .service-heading { justify-content: center; }
     .agents {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       align-items: end;
       gap: clamp(16px, 3vw, 36px);
       padding: 0;
@@ -395,7 +348,7 @@
     }
     .read-label {
       position: absolute;
-      right: 24px;
+      right: 12px;
       padding: 8px 12px;
       border: 1px solid #b8d9cf;
       border-radius: 8px;
@@ -666,14 +619,6 @@
     All marks remain property of their respective owners; used for product identification.
   -->
   <main class="diagram" aria-label="Knowledge factory architecture">
-  <section class="human" aria-labelledby="human-title">
-    <h2 id="human-title">Human</h2>
-    <p>Initiates work and reviews replies in chat</p>
-  </section>
-  <div class="chat-connection" role="img" aria-label="Bidirectional Chat between Human and the Microsoft Foundry system: human requests and system replies.">
-    <span class="chat-arrows" aria-hidden="true"></span>
-    <span class="chat-label" aria-hidden="true">Chat<small>Requests / replies</small></span>
-  </div>
   <section class="foundry" aria-labelledby="foundry-title">
     <h1 class="service-heading" id="foundry-title"><img class="service-icon" src="data:image/svg+xml;base64,PHN2ZyBpZD0idXVpZC02MjA1MDExNy02MzVlLTQyZWQtOTAyYi0yYmEyZWZkOWE3MjIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiB2aWV3Qm94PSIwIDAgMTggMTgiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0idXVpZC01YTdiZDdmYS02OTM3LTQ0YmQtYTViYS1lMjNlZGRiYjZkMzUiIHgxPSIxMC45MSIgeTE9IjEzLjY2IiB4Mj0iMTMuNjIiIHkyPSIxMy42NiIgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSgwIDIwKSBzY2FsZSgxIC0xKSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzMwMmVjOSIgLz48c3RvcCBvZmZzZXQ9Ii4xMiIgc3RvcC1jb2xvcj0iIzE1MTY5OCIgLz48c3RvcCBvZmZzZXQ9Ii4yNSIgc3RvcC1jb2xvcj0iIzBhMGI3ZSIgLz48c3RvcCBvZmZzZXQ9Ii40MyIgc3RvcC1jb2xvcj0iIzA5MGM3ZiIgLz48c3RvcCBvZmZzZXQ9Ii41MSIgc3RvcC1jb2xvcj0iIzE0MTY5OCIgLz48c3RvcCBvZmZzZXQ9Ii42MSIgc3RvcC1jb2xvcj0iIzI4MmFjNCIgLz48c3RvcCBvZmZzZXQ9Ii43NyIgc3RvcC1jb2xvcj0iIzhlOGZmNCIgLz48c3RvcCBvZmZzZXQ9Ii44NSIgc3RvcC1jb2xvcj0iI2E3YTZmNyIgLz48c3RvcCBvZmZzZXQ9Ii45MSIgc3RvcC1jb2xvcj0iI2NhY2FmYiIgLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIC8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InV1aWQtYTliMmFjNzgtYmZmMC00NzVkLTg5ZGYtMmM5N2YyMTIyZjkzIiB4MT0iMTIuMjYiIHkxPSI4LjMyIiB4Mj0iMTIuMjYiIHkyPSIxOC4yMyIgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSgwIDIwKSBzY2FsZSgxIC0xKSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iLjAyIiBzdG9wLWNvbG9yPSIjMjAxYmE2IiAvPjxzdG9wIG9mZnNldD0iLjY0IiBzdG9wLWNvbG9yPSIjMmQyOWM3IiAvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzIwMWJhNiIgLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0idXVpZC0wM2IzYjcwYy0xYzhkLTRiM2YtOTkzNS1kOWRhMmIyMGRlMmYiIHgxPSIxNC4xOSIgeTE9IjguMjciIHgyPSIxNC4xOSIgeTI9IjE0LjQ3IiBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMjApIHNjYWxlKDEgLTEpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMzUzMGMzIiAvPjxzdG9wIG9mZnNldD0iLjUiIHN0b3AtY29sb3I9IiM2ZDcxZDEiIC8+PHN0b3Agb2Zmc2V0PSIuOTciIHN0b3AtY29sb3I9IiNjMGJmZjUiIC8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZTNlNGZmIiAvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJ1dWlkLWNhYmM4ZWM5LTMyOTMtNDRiOC1hMzNiLTcwODIzZjU4M2IzMCIgeDE9IjYuNTEiIHkxPSIzIiB4Mj0iNi41MSIgeTI9IjE5LjE1IiBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMjApIHNjYWxlKDEgLTEpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMzAyZWM5IiAvPjxzdG9wIG9mZnNldD0iLjQ1IiBzdG9wLWNvbG9yPSIjMzAyZWM5IiAvPjxzdG9wIG9mZnNldD0iLjk1IiBzdG9wLWNvbG9yPSIjY2FjYWZiIiAvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzdmN2VhZiIgLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBkPSJNMTEuOTYsMTEuNjhzLjA3LS4xLjA3LS4yNHYtMy44N2MwLS44NS42Ni0xLjc2LDEuNTktMi4wMy0uMDYtLjE5LS42NC0yLjExLS44MS0yLjY1LS4xNy0uNTYtLjY3LTEuOS0xLjI5LTEuOSwwLDAsMCwwLS4wMSwwaDBzLS4wOS4wNS0uMTMuMTNjLS4zMi41OC0uNDYsMy4wMi0uNDYsNC44NHYyLjI2Yy4yNy45Ny45MSwzLjIyLjk2LDMuMzUsMCwwLC4wNS4xLjA5LjFoMFoiIGZpbGw9InVybCgjdXVpZC01YTdiZDdmYS02OTM3LTQ0YmQtYTViYS1lMjNlZGRiYjZkMzUpIiAvPjxwYXRoIGQ9Ik0xMS45NiwxMS42OHMuMDctLjEuMDctLjI0di0zLjg3YzAtLjg1LjY2LTEuNzYsMS41OS0yLjAzLS4wNi0uMTktLjY0LTIuMTEtLjgxLTIuNjUtLjE3LS41Ni0uNjctMS45LTEuMjktMS45LDAsMCwwLDAtLjAxLDBoMHMtLjA5LjA1LS4xMy4xM2MtLjMyLjU4LS40NiwzLjAyLS40Niw0Ljg0djIuMjZjLjI3Ljk3LjkxLDMuMjIuOTYsMy4zNSwwLDAsLjA1LjEuMDkuMWgwWiIgZmlsbD0idXJsKCN1dWlkLWE5YjJhYzc4LWJmZjAtNDc1ZC04OWRmLTJjOTdmMjEyMmY5MykiIC8+PHBhdGggZD0iTTE2LjAxLDUuNDZoLTEuODFjLTEuMjEsMC0yLjE3LDEuMDktMi4xNywyLjExdjMuODdjMCwuMTQtLjA0LjI0LS4wNy4yNHMtLjA5LS4xLS4wOS0uMWMwLDAsLjA3LjIxLjE3LjIxaDEuOThjLjYyLDAsMi40OC0uNjEsMi40OC0yLjUydi0zLjI1YzAtLjQxLS4yNC0uNTUtLjQ5LS41NVoiIGZpbGw9InVybCgjdXVpZC0wM2IzYjcwYy0xYzhkLTRiM2YtOTkzNS1kOWRhMmIyMGRlMmYpIiAvPjxwYXRoIGQ9Ik0yLjM0LDE3aDUuMzhjMi4zNSwwLDMuMi0yLjAzLDMuMi0zLjgxdi03LjIzYzAtMi4wOC4xOS00Ljk3LjYxLTQuOTdoLTMuMjNjLS43NywwLTEuNDMuODItMi4xOCwyLjQ4LS43NSwxLjY2LTQuMzYsMTEuODctNC41MiwxMi4zNi0uMjYuNzktLjAyLDEuMTYuNzQsMS4xNloiIGZpbGw9InVybCgjdXVpZC1jYWJjOGVjOS0zMjkzLTQ0YjgtYTMzYi03MDgyM2Y1ODNiMzApIiAvPjwvc3ZnPg==" alt=""><span>Microsoft Foundry</span></h1>
     <ul class="agents" aria-label="Agents">
@@ -682,14 +627,7 @@
           <path d="M12 3v3M10 3h4M7 7h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-7a3 3 0 0 1 3-3ZM1 12v4M23 12v4M8 16h8"/>
           <circle cx="8.5" cy="11.5" r=".7"/><circle cx="15.5" cy="11.5" r=".7"/>
         </svg>
-        <span id="a1-name">A1</span>
-      </li>
-      <li class="agent">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M12 3v3M10 3h4M7 7h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-7a3 3 0 0 1 3-3ZM1 12v4M23 12v4M8 16h8"/>
-          <circle cx="8.5" cy="11.5" r=".7"/><circle cx="15.5" cy="11.5" r=".7"/>
-        </svg>
-        <div class="agent-identity"><span id="a2-name">A2</span><small class="agent-type">Hosted agent</small></div>
+        <span id="agent-name">Agent</span>
       </li>
       <li class="routine" aria-labelledby="routine-title">
         <header class="routine-header">
@@ -712,7 +650,7 @@
       <div class="tools-layout">
     <section class="skills" aria-labelledby="skills-title">
       <h3 id="skills-title">Skills</h3>
-      <div class="agent-read-badge">A1 + A2: Read-only access</div>
+      <div class="agent-read-badge">Agent: Read-only access</div>
       <ul class="files" aria-label="Markdown files">
         <li class="file" aria-label="Markdown file">.md</li>
         <li class="file" aria-label="Markdown file">.md</li>
@@ -739,7 +677,7 @@
     </section>
     <section class="knowledge-sources" aria-labelledby="knowledge-sources-title">
       <h2 id="knowledge-sources-title">Knowledge (Foundry IQ)</h2>
-      <div class="agent-read-badge">A1 + A2: Read-only access</div>
+      <div class="agent-read-badge">Agent: Read-only access</div>
       <ul class="source-items">
         <li><img src="data:image/svg+xml;base64,PHN2ZyBpZD0iZjQ3MGUxMTItZjFkOC00YzE4LWEzODEtOWI1NGUxMWE5Y2EzIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgdmlld0JveD0iMCAwIDE4IDE4Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImIxOThmOWFkLTIyNGUtNGYzNy05OWJiLWYxYzVhMjBkMzkxNiIgeDE9IjkiIHkxPSIwLjM2IiB4Mj0iOSIgeTI9IjE4LjMxIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwLjE4IiBzdG9wLWNvbG9yPSIjNWVhMGVmIiAvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwNzhkNCIgLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48dGl0bGU+SWNvbi13ZWItNDQ8L3RpdGxlPjxwYXRoIGQ9Ik0xOCwxMS4zMmE0LjEyLDQuMTIsMCwwLDAtMy41MS00LDUuMTUsNS4xNSwwLDAsMC01LjI1LTUsNS4yNSw1LjI1LDAsMCwwLTUsMy40OUE0Ljg2LDQuODYsMCwwLDAsMCwxMC41OWE1LDUsMCwwLDAsNS4wNyw0LjgybC40NCwwaDguMjFhLjc4Ljc4LDAsMCwwLC4yMiwwQTQuMTMsNC4xMywwLDAsMCwxOCwxMS4zMloiIGZpbGw9InVybCgjYjE5OGY5YWQtMjI0ZS00ZjM3LTk5YmItZjFjNWEyMGQzOTE2KSIgLz48cGF0aCBkPSJNMTIuMzMsNi41OWEzLjA3LDMuMDcsMCwwLDAtNS42MS44NSwzLjE2LDMuMTYsMCwwLDAsLjMzLDIuMjdMNC43MSwxMi4wOGEuNzkuNzksMCwwLDAsMCwxLjEyLjc4Ljc4LDAsMCwwLC41Ni4yMy43Ni43NiwwLDAsMCwuNTYtLjIzbDIuMzMtMi4zNmEzLjE0LDMuMTQsMCwwLDAsLjgxLjMzLDMuMDgsMy4wOCwwLDAsMCwzLjM2LTQuNThabS0uNTQsMi4xQTIuMTYsMi4xNiwwLDAsMSw5LjcsMTAuMzRhMS43OSwxLjc5LDAsMCwxLS41MS0uMDcsMS44NywxLjg3LDAsMCwxLS43LS4zMiwyLjEzLDIuMTMsMCwwLDEtLjU2LS41NiwyLjE3LDIuMTcsMCwwLDEtLjMxLTEuNzNBMi4xNCwyLjE0LDAsMCwxLDkuNyw2YTIuMzEsMi4zMSwwLDAsMSwuNTIuMDYsMi4xOCwyLjE4LDAsMCwxLDEuMzIsMUEyLjEzLDIuMTMsMCwwLDEsMTEuNzksOC42OVoiIGZpbGw9IiNmMmYyZjIiIC8+PGVsbGlwc2UgY3g9IjkuNjkiIGN5PSI4LjE4IiByeD0iMi4xNSIgcnk9IjIuMTYiIGZpbGw9IiM4M2I5ZjkiIC8+PC9zdmc+" alt=""><span>Azure AI Search Index</span></li>
         <li><img src="data:image/svg+xml;base64,PHN2ZyBpZD0iZjJmMDQzNDktOGFlZS00NDEzLTg0YzktYTkwNTM2MTFiMzE5IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgdmlld0JveD0iMCAwIDE4IDE4Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImFkNGM0Zjk2LTA5YWEtNGY5MS1iYTEwLTVjYjhhZDUzMGY3NCIgeDE9IjkiIHkxPSIxNS44MyIgeDI9IjkiIHkyPSI1Ljc5IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjYjNiM2IzIiAvPjxzdG9wIG9mZnNldD0iMC4yNiIgc3RvcC1jb2xvcj0iI2MxYzFjMSIgLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlNmU2ZTYiIC8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHRpdGxlPkljb24tc3RvcmFnZS04NjwvdGl0bGU+PHBhdGggZD0iTS41LDUuNzloMTdhMCwwLDAsMCwxLDAsMHY5LjQ4YS41Ny41NywwLDAsMS0uNTcuNTdIMS4wN2EuNTcuNTcsMCwwLDEtLjU3LS41N1Y1Ljc5QTAsMCwwLDAsMSwuNSw1Ljc5WiIgZmlsbD0idXJsKCNhZDRjNGY5Ni0wOWFhLTRmOTEtYmExMC01Y2I4YWQ1MzBmNzQpIiAvPjxwYXRoIGQ9Ik0xLjA3LDIuMTdIMTYuOTNhLjU3LjU3LDAsMCwxLC41Ny41N1Y1Ljc5YTAsMCwwLDAsMSwwLDBILjVhMCwwLDAsMCwxLDAsMFYyLjczQS41Ny41NywwLDAsMSwxLjA3LDIuMTdaIiBmaWxsPSIjMzdjMmIxIiAvPjxwYXRoIGQ9Ik0yLjgxLDYuODlIMTUuMThhLjI3LjI3LDAsMCwxLC4yNi4yN3YxLjRhLjI3LjI3LDAsMCwxLS4yNi4yN0gyLjgxYS4yNy4yNywwLDAsMS0uMjYtLjI3VjcuMTZBLjI3LjI3LDAsMCwxLDIuODEsNi44OVoiIGZpbGw9IiNmZmYiIC8+PHBhdGggZD0iTTIuODIsOS42OEgxNS4xOWEuMjcuMjcsMCwwLDEsLjI2LjI3djEuNDFhLjI3LjI3LDAsMCwxLS4yNi4yN0gyLjgyYS4yNy4yNywwLDAsMS0uMjYtLjI3VjEwQS4yNy4yNywwLDAsMSwyLjgyLDkuNjhaIiBmaWxsPSIjMzdjMmIxIiAvPjxwYXRoIGQ9Ik0yLjgyLDEyLjVIMTUuMTlhLjI3LjI3LDAsMCwxLC4yNi4yN3YxLjQxYS4yNy4yNywwLDAsMS0uMjYuMjdIMi44MmEuMjcuMjcsMCwwLDEtLjI2LS4yN1YxMi43N0EuMjcuMjcsMCwwLDEsMi44MiwxMi41WiIgZmlsbD0iIzI1ODI3NyIgLz48L3N2Zz4=" alt=""><span>Azure Blob Storage</span></li>
@@ -772,7 +710,7 @@
     <p class="storage-purpose">Change proposal storage</p>
     <p class="approval-note">Human approval required before proposed skill changes are published.</p>
   </section>
-  <svg class="cosmos-connection" role="img" aria-label="Curator has write access to Azure Cosmos DB, the change proposal storage. No read permission is implied.">
+  <svg class="cosmos-connection" role="img" aria-label="Curator uses MCP to write to Azure Cosmos DB, the change proposal storage. No read permission is implied.">
     <defs>
       <marker id="cosmos-write-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
         <path d="M 0 0 L 8 4 L 0 8 Z" fill="#b65d36"></path>
@@ -781,24 +719,22 @@
     <path class="cosmos-write-path" marker-end="url(#cosmos-write-arrow)"></path>
     <circle r="4"></circle>
   </svg>
-  <div class="cosmos-write-label">Write access</div>
-  <svg class="telemetry-connection" role="img" aria-label="A1 and A2 emit traces via OTel to Azure Application Insights, which contains Traces and Logs.">
+  <div class="cosmos-write-label">MCP: Write access</div>
+  <svg class="telemetry-connection" role="img" aria-label="Agent emits traces via OTel to Azure Application Insights, which contains Traces and Logs.">
     <defs>
       <marker id="telemetry-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
         <path d="M 0 0 L 8 4 L 0 8 Z" fill="#6875ba"></path>
       </marker>
     </defs>
-    <path class="telemetry-branches"></path>
-    <path class="telemetry-trunk" marker-end="url(#telemetry-arrow)"></path>
-    <circle r="4"></circle>
+    <path class="telemetry-path" marker-end="url(#telemetry-arrow)"></path>
     <circle r="4"></circle>
   </svg>
-  <svg class="read-connection" role="img" aria-label="Curator has read-only access to Azure Application Insights. Dashed line denotes permission, not telemetry export.">
+  <svg class="read-connection" role="img" aria-label="Curator uses MCP for read-only access to Azure Application Insights. Dashed line denotes permission, not telemetry export.">
     <path></path>
     <circle r="4"></circle>
     <circle r="4"></circle>
   </svg>
-  <div class="read-label">Read-only access<small>Curator permission</small></div>
+  <div class="read-label">MCP: Read-only access<small>Curator permission</small></div>
   <svg class="skills-connection" role="img" aria-label="Curator has read and write access to skills.">
     <defs>
       <marker id="skills-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
@@ -808,17 +744,15 @@
     <path class="skills-access-path" marker-start="url(#skills-arrow)" marker-end="url(#skills-arrow)"></path>
   </svg>
   <div class="skills-access-label">Read / write access</div>
-  <svg class="agent-read-connection" role="img" aria-label="A1 and A2 each have read-only access to both Skills and Knowledge (Foundry IQ). Amber dashed arrows denote permissions, not telemetry.">
+  <svg class="agent-read-connection" role="img" aria-label="Agent has read-only access to both Skills and Knowledge (Foundry IQ). Amber dashed arrows denote permissions, not telemetry.">
     <defs>
       <marker id="agent-read-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
         <path d="M 0 0 L 8 4 L 0 8 Z" fill="#aa741f"></path>
       </marker>
     </defs>
-    <path class="agent-read-origins"></path>
     <path class="agent-read-trunk"></path>
     <path class="agent-read-skills" marker-end="url(#agent-read-arrow)"></path>
     <path class="agent-read-sources" marker-end="url(#agent-read-arrow)"></path>
-    <circle r="4"></circle>
     <circle r="4"></circle>
   </svg>
   </main>
@@ -886,25 +820,19 @@
         endpoint.setAttribute("cy", index === 0 ? startY : endY);
       });
       readLabel.style.top = `${foundry.bottom - bounds.top + 77}px`;
-      const emitters = ["#a1-name", "#a2-name"].map(selector =>
-        document.querySelector(selector).closest(".agent").getBoundingClientRect());
+      const agent = document.querySelector("#agent-name").closest(".agent").getBoundingClientRect();
+      const telemetryStartX = agent.left + agent.width / 2 - bounds.left;
+      const telemetryStartY = agent.bottom - bounds.top;
       const telemetryLaneX = foundry.left - bounds.left + 18;
-      const origins = emitters.map(agent => ({
-        x: agent.left + agent.width / 2 - bounds.left,
-        y: agent.bottom - bounds.top
-      }));
-      telemetryConnection.setAttribute("viewBox", `0 0 ${bounds.width} ${bounds.height}`);
-      telemetryConnection.querySelector(".telemetry-branches").setAttribute("d",
-        origins.map(({ x, y }) => `M ${x} ${y} V ${y + 10} H ${telemetryLaneX}`).join(" "));
       const destinationX = insights.left + insights.width / 2 - bounds.left;
       const destinationY = insights.top - bounds.top;
       const turnY = foundry.bottom - bounds.top + 48;
-      telemetryConnection.querySelector(".telemetry-trunk").setAttribute("d",
-        `M ${telemetryLaneX} ${Math.min(...origins.map(origin => origin.y + 10))} V ${turnY} H ${destinationX} V ${destinationY}`);
-      telemetryConnection.querySelectorAll("circle").forEach((endpoint, index) => {
-        endpoint.setAttribute("cx", origins[index].x);
-        endpoint.setAttribute("cy", origins[index].y);
-      });
+      telemetryConnection.setAttribute("viewBox", `0 0 ${bounds.width} ${bounds.height}`);
+      telemetryConnection.querySelector(".telemetry-path").setAttribute("d",
+        `M ${telemetryStartX} ${telemetryStartY} V ${telemetryStartY + 10} H ${telemetryLaneX} V ${turnY} H ${destinationX} V ${destinationY}`);
+      const telemetryOrigin = telemetryConnection.querySelector("circle");
+      telemetryOrigin.setAttribute("cx", telemetryStartX);
+      telemetryOrigin.setAttribute("cy", telemetryStartY);
       const skills = document.querySelector(".skills").getBoundingClientRect();
       const tools = document.querySelector(".tools").getBoundingClientRect();
       const curatorSkillsX = curator.left + curator.width / 2 - bounds.left;
@@ -915,29 +843,23 @@
       skillsAccessLabel.style.left = `${curatorSkillsX}px`;
       skillsAccessLabel.style.top = `${tools.top - bounds.top - 58}px`;
       const sources = document.querySelector(".knowledge-sources").getBoundingClientRect();
-      const stackedAgents = emitters[1].top >= emitters[0].bottom;
+      const stackedAgents = curator.top >= agent.bottom;
       const accessLaneX = Math.max(telemetryLaneX + 8, Math.min(skills.left, sources.left) - bounds.left - 14);
-      const readOrigins = emitters.map(agent => ({
-        x: (stackedAgents ? agent.left : agent.left + agent.width / 4) - bounds.left,
-        y: (stackedAgents ? agent.top + agent.height / 2 : agent.bottom) - bounds.top
-      }));
-      const accessJoinY = readOrigins.map(origin => origin.y + (stackedAgents ? 0 : 34));
-      agentReadConnection.setAttribute("viewBox", `0 0 ${bounds.width} ${bounds.height}`);
-      agentReadConnection.querySelector(".agent-read-origins").setAttribute("d",
-        readOrigins.map(({ x, y }, index) =>
-          `M ${x} ${y} V ${accessJoinY[index]} H ${accessLaneX}`).join(" "));
+      const accessStartX = (stackedAgents ? agent.left : agent.left + agent.width / 4) - bounds.left;
+      const accessStartY = (stackedAgents ? agent.top + agent.height / 2 : agent.bottom) - bounds.top;
+      const accessTurnY = accessStartY + (stackedAgents ? 0 : 34);
       const skillsReadY = skills.top + skills.height / 2 - bounds.top;
       const sourcesReadY = sources.top + sources.height / 2 - bounds.top;
+      agentReadConnection.setAttribute("viewBox", `0 0 ${bounds.width} ${bounds.height}`);
       agentReadConnection.querySelector(".agent-read-trunk").setAttribute("d",
-        `M ${accessLaneX} ${Math.min(...accessJoinY)} V ${sourcesReadY}`);
+        `M ${accessStartX} ${accessStartY} V ${accessTurnY} H ${accessLaneX} V ${sourcesReadY}`);
       agentReadConnection.querySelector(".agent-read-skills").setAttribute("d",
         `M ${accessLaneX} ${skillsReadY} H ${skills.left - bounds.left}`);
       agentReadConnection.querySelector(".agent-read-sources").setAttribute("d",
         `M ${accessLaneX} ${sourcesReadY} H ${sources.left - bounds.left}`);
-      agentReadConnection.querySelectorAll("circle").forEach((endpoint, index) => {
-        endpoint.setAttribute("cx", readOrigins[index].x);
-        endpoint.setAttribute("cy", readOrigins[index].y);
-      });
+      const accessOrigin = agentReadConnection.querySelector("circle");
+      accessOrigin.setAttribute("cx", accessStartX);
+      accessOrigin.setAttribute("cy", accessStartY);
       const cosmos = document.querySelector(".cosmos").getBoundingClientRect();
       const writeStartX = curator.right - bounds.left;
       const writeStartY = curator.top + 18 - bounds.top;
